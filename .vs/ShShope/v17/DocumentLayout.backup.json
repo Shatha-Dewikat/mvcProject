@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MVC\\ShShope\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\migrations\\20251101140533_yourmigrationname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\migrations\\20251101140533_yourmigrationname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\viewmodels\\productsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\viewmodels\\productsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|d:\\mvc\\shshope\\shshope\\areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4EDACC62-2265-482D-82ED-0EE3B29A1FCD}|ShShope\\ShShope.csproj|solutionrelative:shshope\\areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251101140533_YourMigrationName.cs",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\Migrations\\20251101140533_YourMigrationName.cs",
+              "RelativeDocumentMoniker": "ShShope\\Migrations\\20251101140533_YourMigrationName.cs",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\Migrations\\20251101140533_YourMigrationName.cs",
+              "RelativeToolTip": "ShShope\\Migrations\\20251101140533_YourMigrationName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:05:33.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbcontext.cs",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\Data\\ApplicationDbcontext.cs",
+              "RelativeDocumentMoniker": "ShShope\\Data\\ApplicationDbcontext.cs",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\Data\\ApplicationDbcontext.cs",
+              "RelativeToolTip": "ShShope\\Data\\ApplicationDbcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAC8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:02:18.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsViewModel.cs",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\ViewModels\\ProductsViewModel.cs",
+              "RelativeDocumentMoniker": "ShShope\\ViewModels\\ProductsViewModel.cs",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\ViewModels\\ProductsViewModel.cs",
+              "RelativeToolTip": "ShShope\\ViewModels\\ProductsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T21:03:07.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShShope\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "ShShope\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T20:26:12.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Products.cs",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "ShShope\\Models\\Products.cs",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\Models\\Products.cs",
+              "RelativeToolTip": "ShShope\\Models\\Products.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:26:30.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ShShope\\Models\\Category.cs",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\Models\\Category.cs",
+              "RelativeToolTip": "ShShope\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T13:40:09.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "ShShope\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "ShShope\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T13:39:40.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ShShope\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ShShope\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:46:34.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "ShShope\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "ShShope\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T13:39:51.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ShShope\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "ShShope\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T13:49:53.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "ShShope\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "ShShope\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T13:39:45.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ShShope\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "D:\\MVC\\ShShope\\ShShope\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "ShShope\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T13:50:09.618Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

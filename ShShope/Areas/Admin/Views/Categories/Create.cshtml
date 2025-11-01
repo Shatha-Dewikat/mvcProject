@@ -1,0 +1,22 @@
+﻿@using ShShope.Models
+@model Category
+@* <form method="post" asp-action="Store" asp-area="Admin">
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" placeholder="Enter category name" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-outline-success btn-sm mt-3">Create</button>
+</form>
+ *@
+@using (Html.BeginForm("Store", "Categories", FormMethod.Post))
+{
+    <div class="form-group">
+        @Html.LabelFor(c => c.Name, new { @class = "form-label" })
+        @Html.EditorFor(c => c.Name, new { htmlAttributes = new { @class = "form-control", placeholder = "Enter Category Name" } })
+        @Html.ValidationMessageFor(c => c.Name)
+    </div>
+    <button type="submit" class="btn btn-block btn-outline-success btn-sm mt-3">Create</button>
+}
+

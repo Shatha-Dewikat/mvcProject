@@ -1,0 +1,12 @@
+﻿@using ShShope.Models
+@model Category
+<form method="post" asp-action="Update" asp-area="Admin">
+    <input type="hidden" asp-for="Id" />
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" placeholder="Enter category name" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-outline-success btn-sm mt-3">Update</button>
+</form>
